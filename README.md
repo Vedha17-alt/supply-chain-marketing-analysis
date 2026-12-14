@@ -8,7 +8,7 @@ An end-to-end analysis of 500 orders to find where an electronics retailer loses
 Profit margin is only **7.4%** on INR 25.8M revenue, and just **52.6%** of orders arrive within the 10-day delivery promise. Which suppliers, channels and pricing decisions drive this?
 
 ## Dataset
-supply_chain_marketing_500.csv. — 500 orders, 23 columns.
+`supply_chain_marketing_500.csv` — 500 orders, 23 columns.
 
 | Area | Columns |
 |---|---|
