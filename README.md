@@ -42,14 +42,9 @@ Excel (formula-driven analysis and charts), Tableau Public (dashboard), Python/p
 
 ## Repository Structure
 ```
-├── data/
-│   └── supply_chain_marketing_500.csv
-├── analysis/
-│   └── supply_chain_marketing_analysis.xlsx
-├── presentation/
-│   └── Supply_Chain_Marketing_Presentation.pptx
-├── dashboard/
-│   └── tableau_dashboard_link.md
+├── supply_chain_marketing_500.csv
+├── supply_chain_marketing_analysis.xlsx
+├── Supply_Chain_Marketing_Presentation.pptx
 └── README.md
 ```
 
