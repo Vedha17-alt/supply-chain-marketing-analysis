@@ -49,8 +49,7 @@ Excel (formula-driven analysis and charts), Tableau Public (dashboard), Python/p
 ```
 
 ## Dashboard
-Tableau Public: _add your link here_
-
+Tableau Public: [View Dashboard](https://public.tableau.com/views/SupplyChainMarketingAnalysis/SupplyChainMarketingPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 ## Limitations and Next Steps
 - Simulated data; validate on a real dataset (for example DataCo Smart Supply Chain or Olist).
 - Add demand forecasting and reorder-point optimisation in Python.
